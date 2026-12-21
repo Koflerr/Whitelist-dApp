@@ -9,3 +9,7 @@ typechain-types
 cache
 artifacts
 
+
+# Frontend build output and local overrides
+dist
+.env.local
